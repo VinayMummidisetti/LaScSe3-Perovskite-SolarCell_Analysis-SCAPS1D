@@ -26,4 +26,4 @@ This repository presents the numerical modeling, parametric sensitivity analysis
 
 The solar cell device architecture, material combinations, and optimization methodology documented in this repository are protected under a **Patent Pending** claim (*Application Awaiting Request for Examination*). 
 
-No license—express, implied, or by estoppel—is granted under any patent rights or copyrights to copy, reproduce, modify, distribute, or commercially exploit the contents of this repository without prior written authorization from the author.
+No license-express, implied, or by estoppel-is granted under any patent rights or copyrights to copy, reproduce, modify, distribute, or commercially exploit the contents of this repository without prior written authorization from the author.
